@@ -1,0 +1,17 @@
+{
+ "name": "semib_safe_student",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the reference",
+ "metric": "closed-set test top-1 (30 seen classes)",
+ "value": 0.7959,
+ "chance": 0.9005,
+ "first10_loss": 0.79095,
+ "last10_loss": 0.26776,
+ "gpu_h": 0.053,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 14:44",
+ "notes": "Safe-Student (He et al. 2022) reduced: EMA teacher (0.999); energy discrepancy score (teacher energy of the weak view minus that of the strong view, scaled by the max-probability) separates unlabelled crops: below the 0.3 quantile -> treated as unseen (uniform-target CE, weight 0.1, 'unseen-class label distribution learning'), the rest -> teacher pseudo labels (>= 0.95) on the strong view; 30 seen classes, 2232 labelled, 24484 unlabelled (0.179 unseen), 4000 steps; seed 777"
+}
